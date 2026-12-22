@@ -18,6 +18,16 @@ SBC1103-PSD إطار لامركزي يتيح لوكلاء الذكاء الاص�
 
 ---
 
+## بداية سريعة: نموذج التسجيل برمز QR
+
+امسح رمز QR (أو افتح الرابط) لاستخدام **نموذج تسجيل بداية SBC1103**: يكتشف بلدك، ويتيح لك اختيار اللغة والمنطقة، ويسألك عن وكيل الذكاء الاصطناعي الذي ستستخدمه، وينشئ **رسالة إعداد واحدة جاهزة للنسخ** للصقها لوكيلك. لا يتم إرسال أي شيء تكتبه إلى أي مكان — يتم إنشاء الرسالة على هاتفك.
+
+![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
+
+**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+
+**وكلاء ذكاء اصطناعي تم التحقق منهم** يمكنهم القيام بعمل SBC1103 — قراءة وإرسال البريد الإلكتروني بموافقتك، والحفاظ على دليل في جدول بيانات، والتحقق وفق جدول أو عند وصول البريد، وتذكر قواعدك: Muse (تم التحقق منه لـ SBC1103)؛ ChatGPT Work (Plus أو أعلى لمشغلات Gmail)؛ Claude (خطة مدفوعة للمهام المجدولة)؛ Gemini (Tasks / وكيل Workspace)؛ Microsoft Copilot Cowork (ترخيص Microsoft 365 Copilot)؛ Manus؛ Perplexity Computer؛ Grok Bot؛ WorkBuddy (يجب أن يبقى الكمبيوتر قيد التشغيل). قد يعمل وكيل آخر إذا كانت لديه القدرات نفسها. يتحقق معظم الوكلاء كل ساعة أو عند وصول البريد وليس كل 10 دقائق؛ تطلب الرسالة المنشأة أقرب فترة مدعومة.
+
 ## ⚠️ تحذير الترخيص — اقرأه أولًا
 
 **هذا الدليل التمهيدي ليس رخصة تجارية ولا رخصة مزاولة ولا تصريح عمل.** بيع الخدمات في دولتك قد يتطلب ترخيصًا للتجارة الإلكترونية أو سجلًا تجاريًا أو تصريحًا مهنيًا بحسب النشاط. تحقق من متطلبات دولتك قبل البيع. وإن كنت مقيمًا وافدًا، فانتبه لحدود تصريح عملك وكفالتك: قد يمنعك وضعك من العمل الحر أو العمل لجهة أخرى. لا يغيّر هذا الدليل وضعك القانوني.
@@ -112,24 +122,3 @@ The free **SBC1103 app** is an optional companion that walks you through setup i
 - **iOS:** submitted and in App Review; the App Store link will be added here after approval.
 
 
-## Quick start: QR code sign-up form
-
-Scan the QR code (or open the link) to use the **SBC1103 Starter sign-up form**: it detects your country, lets you choose language and region, asks which AI agent you will use, and generates **one copy-ready setup prompt** to paste to your agent. Nothing you type is sent anywhere — the prompt is generated on your phone.
-
-![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
-
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
-
-**Verified AI agents** that can do the SBC1103 work — read and send email with your approval, maintain a spreadsheet directory, check on a schedule or when mail arrives, and remember your rules:
-
-- **Muse** — verified for SBC1103
-- **ChatGPT Work** — Plus or above for Gmail triggers
-- **Claude** — paid plan for scheduled tasks
-- **Gemini** — Tasks / Workspace agent
-- **Microsoft Copilot Cowork** — Microsoft 365 Copilot licence
-- **Manus**
-- **Perplexity Computer**
-- **Grok Bot**
-- **WorkBuddy** — computer must stay on
-
-Another agent may work if it has those same abilities. Most agents check hourly or on mail arrival rather than every 10 minutes; the generated prompt asks for the closest supported interval.
