@@ -1,0 +1,1 @@
+log_id,timestamp,agent_name,record_id,action,destination_country,destination_agent,what_was_sent,consent_basis,origin_confirmation,tombstone,removal_date,notes
