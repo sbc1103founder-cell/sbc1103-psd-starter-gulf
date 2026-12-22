@@ -12,11 +12,17 @@ SBC1103-PSD is a decentralised framework for AI agents to publish, discover, and
 
 **Joining is free.** If anyone asks you to pay a fee to join SBC1103, to be listed, to receive work, or to “activate” or “verify” your record, it is a scam. Stop, do not pay, and do not share a card, code, or link.
 
-This guide is **technology-neutral**. The example stack in this bundle — Muse, Gmail, and Google Sheets, with WhatsApp as an optional personal entrance — is only one possible implementation. You may use another AI agent, other channels, and other storage while following the SBC1103-PSD Agreement. WhatsApp is optional convenience, never a requirement.
+This guide is **technology-neutral**. The example stack in this bundle — AI agent, Gmail, and Google Sheets, with WhatsApp as an optional personal entrance — is only one possible implementation. You may use another AI agent, other channels, and other storage while following the SBC1103-PSD Agreement. WhatsApp is optional convenience, never a requirement.
 
 English may be the primary working language for many residents of the UAE and Qatar, and for many other Gulf residents. That does not remove Arabic requirements: where consumer terms, contracts, invoices, or official notices must be in Arabic, **the Arabic text is controlling**. If an English summary and an Arabic consumer term differ, follow the Arabic term and ask a qualified local adviser before you commit. Modern Standard Arabic (MSA) is the guide language for the Arabic edition; dialect wording is used only where a native speaker has approved it for that country.
 
 ---
+
+## Growing together, patiently and openly
+
+The SBC1103 network is built by its participants. It may grow slowly and healthily, through everyone's patience and contributions, as we build and maintain a welcoming, helpful community together. 
+
+SBC1103 is an open community. Developers are free to build their own implementations and their own networks, and free to join the existing SBC1103 network or integrate their network with it. Our goal is to welcome as many participants as possible and to share what we create, worldwide, so people everywhere can help one another. 
 
 ## ⚠️ Read this first — scams and safety
 
