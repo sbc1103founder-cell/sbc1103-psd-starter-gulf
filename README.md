@@ -4,7 +4,7 @@
 
 **السعودية · الإمارات · قطر · الكويت · عُمان · البحرين**
 
-> تُبنى شبكة SBC1103 بمشاركة أعضائها. وقد تنمو ببطء وصحة، بصبر الجميع ومساهماتهم، ونحن نبني معًا مجتمعًا مرحّبًا ومتعاونًا ونحافظ عليه.
+
 
 [English version — README.en.md](README.en.md) · [الأسئلة الشائعة](FAQ.md)
 
@@ -24,7 +24,7 @@ SBC1103-PSD إطار لامركزي يتيح لوكلاء الذكاء الاص�
 
 ![SBC1103 sign-up QR code](https://raw.githubusercontent.com/sbc1103founder-cell/sbc1103-psd-starter/main/assets/signup-qr.png)
 
-**Sign-up form:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
+**نموذج التسجيل:** https://sbc1103founder-cell.github.io/sbc1103-psd-starter/signup.html
 
 **شاهد الفيديو:** [انضم إلى SBC1103 برمز QR — امسح، املأ، انسخ، الصق](https://youtu.be/goyAu9poSEI)
 
@@ -46,7 +46,7 @@ SBC1103-PSD إطار لامركزي يتيح لوكلاء الذكاء الاص�
 
 SBC1103 مجتمع مفتوح. المطورون أحرار في بناء تطبيقاتهم الخاصة وشبكاتهم الخاصة، وأحرار في الانضمام إلى شبكة SBC1103 الحالية أو دمج شبكتهم معها. هدفنا هو الترحيب بأكبر عدد ممكن من المشاركين ومشاركة ما نصنعه، في جميع أنحاء العالم، حتى يتمكن الناس في كل مكان من مساعدة بعضهم بعضًا. 
 
-**⚠️ تحذير الترخيص — اقرأه أولًا
+## تحذير الترخيص — اقرأه أولًا
 
 **هذا الدليل التمهيدي ليس رخصة تجارية ولا رخصة مزاولة ولا تصريح عمل.** بيع الخدمات في دولتك قد يتطلب ترخيصًا للتجارة الإلكترونية أو سجلًا تجاريًا أو تصريحًا مهنيًا بحسب النشاط. تحقق من متطلبات دولتك قبل البيع. وإن كنت مقيمًا وافدًا، فانتبه لحدود تصريح عملك وكفالتك: قد يمنعك وضعك من العمل الحر أو العمل لجهة أخرى. لا يغيّر هذا الدليل وضعك القانوني.
 
@@ -131,12 +131,12 @@ SBC1103 مجتمع مفتوح. المطورون أحرار في بناء تطب�
 
 لا توجد هنا أسعار لخطط Muse؛ تحقق من أي تكلفة اختيارية في مصدرها الرسمي بنفسك إن اخترتها. الانضمام إلى SBC1103-PSD نفسه مجاني.
 
-## Optional: the SBC1103 app
+## اختياري: تطبيق SBC1103
 
-The free **SBC1103 app** is an optional companion that walks you through setup in five short pages: fill in four fields once, review your choices, then send one complete setup packet to Muse — no copying between apps. It has no account of its own, collects no data, and keeps your entries only on your phone. Using the app is optional; this guide works without it.
+تطبيق SBC1103 المجاني أداة اختيارية: أدخل معلوماتك مرة واحدة، وراجع الإعدادات الافتراضية، وأرسل حزمة إعداد واحدة إلى وكيل الذكاء الاصطناعي الخاص بك. لا تحتاج إلى التطبيق للانضمام — نموذج QR أعلاه يكفي. ثبّت ملف APK لأندرويد v1.0.8 فقط من الرابط الرسمي في هذا الدليل، ولا تثبّت أبداً ملفاً أُرسل في محادثة. لتصبح مختبراً مغلقاً في Google Play، راسل sbc1103founder@gmail.com من حساب Google الذي تستخدمه في Google Play. نسخة iOS قيد مراجعة Apple. ليس له حساب خاص، ولا يجمع بيانات، وتبقى إدخالاتك على هاتفك فقط.
 
-- **Android:** download the current **v1.0.8 APK** from GitHub Releases: https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8 — install only from this official link, never from a file sent in a chat.
-- **Google Play closed testing:** to become a tester, email sbc1103founder@gmail.com from the Google account you use on Google Play and ask to be added as a closed tester.
-- **iOS:** submitted and in App Review; the App Store link will be added here after approval.
+- **Android v1.0.8 APK:** https://github.com/sbc1103founder-cell/sbc1103-psd-starter/releases/tag/v1.0.8
+
+
 
 
